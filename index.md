@@ -15,7 +15,7 @@ While we are applying it on a higher level these days, this general approach tow
 Most of the questions I am interested in somehow pertain to how to appropriately formulate morphisms of QFTs and quantum lattice systems and what are the implications of this structure. My current research revolves around exploring what happens microscopically in lattice models with categorical symmetry when I break Adrian's famous rigidity theorem. Specifically I am trying to understand:
 
 - Davydov-Yetter Cohomology
-- Countably infinite or non-semi-simple categorical symmetries.
+- Countably infinite and non-semi-simple categorical symmetries.
 - The Symmetry TFT and its microscopic realization in terms of (higher?) matrix product states and (higher?) matrix product operators via (higher?) Hopf-ish algebraic data.
 - What is a lattice translation?
 
