@@ -16,7 +16,8 @@ Most of the questions I am interested in somehow pertain to how to appropriately
 
 - Davydov-Yetter Cohomology
 - Countably infinite or non-semi-simple categorical symmetries.
-- The Symmetry TFT and its microscopic realization in terms of (higher?) matrix product states (MPS) and (higher?) matrix product operators (MPO) via (higher?) Hopf-ish algebraic data.
+- The Symmetry TFT and its microscopic realization in terms of (higher?) matrix product states and (higher?) matrix product operators via (higher?) Hopf-ish algebraic data.
+- What is a lattice translation?
 
 If you are curious about my background, you can check out my [CV](/assets/Noah_Ringrose_CV_Nov_2025.pdf), though it may or may not be a bit out of date depending on when you are reading this.
 
