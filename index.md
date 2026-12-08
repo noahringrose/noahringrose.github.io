@@ -16,6 +16,7 @@ Most of the questions I am interested in somehow pertain to how to appropriately
 
 - Davydov-Yetter Cohomology
 - Countably infinite and non-semi-simple categorical symmetries.
+- 1-form and (-1)-form symmetries in 1+1d theories.
 - The Symmetry TFT and its microscopic realization in terms of (higher?) matrix product states and (higher?) matrix product operators via (higher?) Hopf-ish algebraic data.
 - What is a lattice translation?
 
