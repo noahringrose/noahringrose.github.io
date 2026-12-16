@@ -17,7 +17,7 @@ Most of the questions I am interested in somehow pertain to how to appropriately
 - Generalizing the Generalized Landau Paradigm for 1+1d theories
 - Davydov-Yetter Cohomology
 - Countably infinite and non-semi-simple categorical symmetries.
-- BrPic$(\mathcal{C})$
+- Brauer-Picard 3-Groups
 - What is a lattice translation?
 
 If you are curious about my background, you can check out my [CV](/assets/Noah_Ringrose_CV_Nov_2025.pdf), though it may or may not be a bit out of date depending on when you are reading this.
